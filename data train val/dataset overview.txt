@@ -1,0 +1,16 @@
+The data consists of MRI images. The data has four classes of images both in training as well as a testing set:
+
+Mild Demented
+Moderate Demented
+Non Demented
+Very Mild Demented
+The data contains two folders. One of them is augmented ones and the other one is originals.
+Originals could be used for validation or test dataset…
+
+Data is augmented from an existing dataset. Original images can be seen in Data Explorer.
+https://www.kaggle.com/datasets/tourist55/alzheimers-dataset-4-class-of-images
+
+My purpose of the publish this dataset is to the usage of augmented images as well as originals. The importance of augmentation is can be a little underrated.
+
+My other purpose here is to upload a reorganized folder structure. You could reach the unorganized one in the link below…
+https://www.kaggle.com/datasets/uraninjo/augmented-alzheimer-mri-dataset

@@ -1,0 +1,25 @@
+# ── Dataset (images) — NOT committed (per request; ~2.6 GB, 237k files) ──
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.nii
+*.nii.gz
+*.dcm
+*.mgz
+
+# ── Build / cache junk ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Clinical medical data (patient records) — excluded per request
+clinic data/alzheimers_disease_data.csv
+**/*alzheimers_disease_data.csv
