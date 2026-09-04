@@ -1,0 +1,93 @@
+=== E3 PET 5-fold CV ===
+
+===== e3_pet_cv fold 0/4 =====
+train=177 val=30 test=56
+  epoch  10/40  train_acc=0.463  val_acc=0.333 f1=0.167
+  epoch  20/40  train_acc=0.475  val_acc=0.400 f1=0.379
+  epoch  30/40  train_acc=0.559  val_acc=0.567 f1=0.534
+  epoch  40/40  train_acc=0.554  val_acc=0.267 f1=0.190
+  FOLD 0 TEST acc=0.518 macro_f1=0.461
+
+===== e3_pet_cv fold 1/4 =====
+train=178 val=28 test=57
+  epoch  10/40  train_acc=0.511  val_acc=0.357 f1=0.190
+  epoch  20/40  train_acc=0.506  val_acc=0.393 f1=0.303
+  epoch  30/40  train_acc=0.500  val_acc=0.286 f1=0.148
+  epoch  40/40  train_acc=0.562  val_acc=0.429 f1=0.291
+  FOLD 1 TEST acc=0.456 macro_f1=0.389
+
+===== e3_pet_cv fold 2/4 =====
+train=183 val=32 test=48
+  epoch  10/40  train_acc=0.464  val_acc=0.344 f1=0.218
+  epoch  20/40  train_acc=0.552  val_acc=0.562 f1=0.523
+  epoch  30/40  train_acc=0.607  val_acc=0.594 f1=0.548
+  epoch  40/40  train_acc=0.667  val_acc=0.438 f1=0.315
+  FOLD 2 TEST acc=0.479 macro_f1=0.465
+
+===== e3_pet_cv fold 3/4 =====
+train=177 val=34 test=52
+  epoch  10/40  train_acc=0.424  val_acc=0.618 f1=0.595
+  epoch  20/40  train_acc=0.492  val_acc=0.647 f1=0.616
+  epoch  30/40  train_acc=0.554  val_acc=0.647 f1=0.635
+  epoch  40/40  train_acc=0.582  val_acc=0.324 f1=0.163
+  FOLD 3 TEST acc=0.500 macro_f1=0.511
+
+===== e3_pet_cv fold 4/4 =====
+train=181 val=32 test=50
+  epoch  10/40  train_acc=0.486  val_acc=0.375 f1=0.292
+  epoch  20/40  train_acc=0.613  val_acc=0.281 f1=0.154
+  epoch  30/40  train_acc=0.564  val_acc=0.438 f1=0.437
+  epoch  40/40  train_acc=0.619  val_acc=0.406 f1=0.397
+  FOLD 4 TEST acc=0.460 macro_f1=0.414
+
+===== e3_pet_cv FINAL: acc=0.483+/-0.024  f1=0.448+/-0.042 =====
+=== E5 tri-modal 5-fold CV (+ E6 holdout eval per fold) ===
+
+===== e5_trimodal_cv fold 0/4 =====
+train=177 val=30 test=56
+  epoch  10/40  train_acc=0.881  val_acc=0.633 f1=0.641
+  epoch  20/40  train_acc=0.932  val_acc=0.767 f1=0.767
+  epoch  30/40  train_acc=0.955  val_acc=0.733 f1=0.725
+  epoch  40/40  train_acc=0.966  val_acc=0.667 f1=0.584
+  FOLD 0 TEST acc=0.732 macro_f1=0.721
+  FOLD 0 vs clinical acc=0.672  vs pathology acc=0.609 (n_valid=64)
+
+===== e5_trimodal_cv fold 1/4 =====
+train=178 val=28 test=57
+  epoch  10/40  train_acc=0.910  val_acc=0.750 f1=0.752
+  epoch  20/40  train_acc=0.944  val_acc=0.857 f1=0.854
+  epoch  30/40  train_acc=0.955  val_acc=0.714 f1=0.714
+  epoch  40/40  train_acc=0.933  val_acc=0.786 f1=0.790
+  FOLD 1 TEST acc=0.825 macro_f1=0.818
+  FOLD 1 vs clinical acc=0.797  vs pathology acc=0.500 (n_valid=64)
+
+===== e5_trimodal_cv fold 2/4 =====
+train=183 val=32 test=48
+  epoch  10/40  train_acc=0.858  val_acc=0.719 f1=0.727
+  epoch  20/40  train_acc=0.913  val_acc=0.844 f1=0.841
+  epoch  30/40  train_acc=0.962  val_acc=0.938 f1=0.935
+  epoch  40/40  train_acc=0.978  val_acc=0.906 f1=0.907
+  FOLD 2 TEST acc=0.812 macro_f1=0.794
+  FOLD 2 vs clinical acc=0.781  vs pathology acc=0.531 (n_valid=64)
+
+===== e5_trimodal_cv fold 3/4 =====
+train=177 val=34 test=52
+  epoch  10/40  train_acc=0.847  val_acc=0.676 f1=0.651
+  epoch  20/40  train_acc=0.938  val_acc=0.824 f1=0.819
+  epoch  30/40  train_acc=0.983  val_acc=0.853 f1=0.854
+  epoch  40/40  train_acc=0.977  val_acc=0.853 f1=0.854
+  FOLD 3 TEST acc=0.846 macro_f1=0.850
+  FOLD 3 vs clinical acc=0.859  vs pathology acc=0.469 (n_valid=64)
+
+===== e5_trimodal_cv fold 4/4 =====
+train=181 val=32 test=50
+  epoch  10/40  train_acc=0.867  val_acc=0.844 f1=0.834
+  epoch  20/40  train_acc=0.928  val_acc=0.875 f1=0.871
+  epoch  30/40  train_acc=0.967  val_acc=0.844 f1=0.844
+  epoch  40/40  train_acc=0.972  val_acc=0.875 f1=0.871
+  FOLD 4 TEST acc=0.780 macro_f1=0.779
+  FOLD 4 vs clinical acc=0.766  vs pathology acc=0.609 (n_valid=64)
+
+===== e5_trimodal_cv FINAL: acc=0.799+/-0.040  f1=0.792+/-0.043 =====
+===== E6: vs_clinical=0.775+/-0.061  vs_pathology=0.544+/-0.057 =====
+=== CV RUNS COMPLETE ===

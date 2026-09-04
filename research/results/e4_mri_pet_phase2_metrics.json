@@ -1,0 +1,37 @@
+{
+  "exp_name": "e4_mri_pet_phase2",
+  "modalities": [
+    "mri",
+    "pet"
+  ],
+  "n_train": 689,
+  "n_val": 146,
+  "n_test": 156,
+  "best_val_f1": 0.4613151927437642,
+  "test_loss": 0.9518980445005955,
+  "test_acc": 0.47435897435897434,
+  "test_macro_f1": 0.40149096088349306,
+  "test_confusion_matrix": [
+    [
+      35,
+      22,
+      1
+    ],
+    [
+      32,
+      36,
+      8
+    ],
+    [
+      2,
+      17,
+      3
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "epochs_run": 40
+}

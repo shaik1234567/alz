@@ -1,0 +1,33 @@
+{
+  "exp_name": "e3d_pet_transfer2d",
+  "modalities": [
+    "pet_transfer2d"
+  ],
+  "n_train": 1113,
+  "n_val": 236,
+  "n_test": 233,
+  "test_acc": 0.4978540772532189,
+  "test_macro_f1": 0.4416511585477103,
+  "test_confusion_matrix": [
+    [
+      61,
+      35,
+      6
+    ],
+    [
+      35,
+      47,
+      21
+    ],
+    [
+      5,
+      15,
+      8
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ]
+}

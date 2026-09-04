@@ -1,0 +1,109 @@
+=== E1 clinical 5-fold CV (full cohort) ===
+fold 0: n_test=339 acc=0.923 f1=0.896
+fold 1: n_test=338 acc=0.923 f1=0.905
+fold 2: n_test=337 acc=0.929 f1=0.904
+fold 3: n_test=337 acc=0.938 f1=0.918
+fold 4: n_test=336 acc=0.917 f1=0.903
+
+e1_clinical_cv FINAL: acc=0.926+/-0.007  f1=0.905+/-0.007
+=== E1b enriched 5-fold CV (full cohort) ===
+fold 0: n_test=339 acc=0.926 f1=0.899
+fold 1: n_test=338 acc=0.917 f1=0.897
+fold 2: n_test=337 acc=0.941 f1=0.918
+fold 3: n_test=337 acc=0.932 f1=0.912
+fold 4: n_test=336 acc=0.911 f1=0.900
+
+e1b_enriched_cv FINAL: acc=0.925+/-0.011  f1=0.905+/-0.008
+=== E3 PET 5-fold CV (full cohort) ===
+
+===== e3_pet_phase2_cv fold 0/4 =====
+train=1071 val=193 test=318
+  epoch  10/40  train_acc=0.561  val_acc=0.513 f1=0.358
+  epoch  20/40  train_acc=0.595  val_acc=0.523 f1=0.361
+  epoch  30/40  train_acc=0.731  val_acc=0.119 f1=0.071
+  epoch  40/40  train_acc=0.875  val_acc=0.466 f1=0.256
+  FOLD 0 TEST acc=0.550 macro_f1=0.515
+
+===== e3_pet_phase2_cv fold 1/4 =====
+train=1074 val=184 test=324
+  epoch  10/40  train_acc=0.556  val_acc=0.505 f1=0.340
+  epoch  20/40  train_acc=0.557  val_acc=0.451 f1=0.207
+  epoch  30/40  train_acc=0.656  val_acc=0.473 f1=0.454
+  epoch  40/40  train_acc=0.805  val_acc=0.522 f1=0.504
+  FOLD 1 TEST acc=0.509 macro_f1=0.472
+
+===== e3_pet_phase2_cv fold 2/4 =====
+train=1080 val=187 test=315
+  epoch  10/40  train_acc=0.566  val_acc=0.529 f1=0.368
+  epoch  20/40  train_acc=0.629  val_acc=0.497 f1=0.373
+  epoch  30/40  train_acc=0.700  val_acc=0.123 f1=0.073
+  epoch  40/40  train_acc=0.890  val_acc=0.439 f1=0.217
+  FOLD 2 TEST acc=0.524 macro_f1=0.366
+
+===== e3_pet_phase2_cv fold 3/4 =====
+train=1073 val=197 test=312
+  epoch  10/40  train_acc=0.539  val_acc=0.310 f1=0.260
+  epoch  20/40  train_acc=0.558  val_acc=0.447 f1=0.228
+  epoch  30/40  train_acc=0.599  val_acc=0.431 f1=0.201
+  epoch  40/40  train_acc=0.673  val_acc=0.421 f1=0.422
+  FOLD 3 TEST acc=0.452 macro_f1=0.432
+
+===== e3_pet_phase2_cv fold 4/4 =====
+train=1085 val=184 test=313
+  epoch  10/40  train_acc=0.556  val_acc=0.522 f1=0.361
+  epoch  20/40  train_acc=0.577  val_acc=0.549 f1=0.373
+  epoch  30/40  train_acc=0.617  val_acc=0.484 f1=0.340
+  epoch  40/40  train_acc=0.718  val_acc=0.418 f1=0.379
+  FOLD 4 TEST acc=0.562 macro_f1=0.537
+
+===== e3_pet_phase2_cv FINAL: acc=0.520+/-0.039  f1=0.464+/-0.061 =====
+=== E5 tri-modal 5-fold CV (full cohort, + E6 holdout eval per fold) ===
+
+===== e5_trimodal_phase2_cv fold 0/4 =====
+train=679 val=111 test=201
+  epoch  10/40  train_acc=0.894  val_acc=0.892 f1=0.900
+  epoch  20/40  train_acc=0.947  val_acc=0.946 f1=0.942
+  epoch  30/40  train_acc=0.951  val_acc=0.937 f1=0.936
+  epoch  40/40  train_acc=0.962  val_acc=0.955 f1=0.949
+  FOLD 0 TEST acc=0.905 macro_f1=0.889
+  FOLD 0 vs clinical acc=0.922  vs pathology acc=0.406 (n_valid=64)
+
+===== e5_trimodal_phase2_cv fold 1/4 =====
+train=669 val=125 test=197
+  epoch  10/40  train_acc=0.916  val_acc=0.936 f1=0.928
+  epoch  20/40  train_acc=0.946  val_acc=0.920 f1=0.913
+  epoch  30/40  train_acc=0.960  val_acc=0.904 f1=0.894
+  epoch  40/40  train_acc=0.969  val_acc=0.904 f1=0.887
+  FOLD 1 TEST acc=0.909 macro_f1=0.867
+  FOLD 1 vs clinical acc=0.922  vs pathology acc=0.375 (n_valid=64)
+
+===== e5_trimodal_phase2_cv fold 2/4 =====
+train=669 val=120 test=202
+  epoch  10/40  train_acc=0.904  val_acc=0.958 f1=0.955
+  epoch  20/40  train_acc=0.936  val_acc=0.950 f1=0.955
+  epoch  30/40  train_acc=0.958  val_acc=0.942 f1=0.942
+  epoch  40/40  train_acc=0.963  val_acc=0.950 f1=0.955
+  FOLD 2 TEST acc=0.926 macro_f1=0.920
+  FOLD 2 vs clinical acc=0.891  vs pathology acc=0.391 (n_valid=64)
+
+===== e5_trimodal_phase2_cv fold 3/4 =====
+train=689 val=109 test=193
+  epoch  10/40  train_acc=0.904  val_acc=0.908 f1=0.913
+  epoch  20/40  train_acc=0.938  val_acc=0.927 f1=0.933
+  epoch  30/40  train_acc=0.951  val_acc=0.917 f1=0.904
+  epoch  40/40  train_acc=0.961  val_acc=0.917 f1=0.895
+  FOLD 3 TEST acc=0.933 macro_f1=0.932
+  FOLD 3 vs clinical acc=0.922  vs pathology acc=0.375 (n_valid=64)
+
+===== e5_trimodal_phase2_cv fold 4/4 =====
+train=677 val=116 test=198
+  epoch  10/40  train_acc=0.905  val_acc=0.871 f1=0.871
+  epoch  20/40  train_acc=0.929  val_acc=0.897 f1=0.889
+  epoch  30/40  train_acc=0.948  val_acc=0.922 f1=0.911
+  epoch  40/40  train_acc=0.965  val_acc=0.905 f1=0.898
+  FOLD 4 TEST acc=0.914 macro_f1=0.903
+  FOLD 4 vs clinical acc=0.891  vs pathology acc=0.391 (n_valid=64)
+
+===== e5_trimodal_phase2_cv FINAL: acc=0.917+/-0.010  f1=0.902+/-0.023 =====
+===== E6: vs_clinical=0.909+/-0.015  vs_pathology=0.388+/-0.012 =====
+=== PHASE 2 CV COMPLETE ===

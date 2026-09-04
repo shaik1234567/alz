@@ -1,0 +1,12 @@
+{
+  "exp_name": "e6_neuropath_calibration_e5_trimodal",
+  "n_holdout": 64,
+  "n_with_valid_npadnc": 64,
+  "accuracy_vs_clinical_dx": 0.78125,
+  "macro_f1_vs_clinical_dx": 0.7870845204178538,
+  "accuracy_vs_neuropathology_gold_standard": 0.515625,
+  "macro_f1_vs_neuropathology_gold_standard": 0.4799301420064132,
+  "spearman_rho_ad_prob_vs_braak_stage": 0.4449201088722214,
+  "spearman_pvalue": 0.00022998740784568132,
+  "note": "Comparing vs_clinical_dx to vs_neuropathology_gold_standard on the SAME held-out subjects directly quantifies clinical-label noise: a gap between the two numbers is the novel contribution's headline finding."
+}

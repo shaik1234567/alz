@@ -1,0 +1,62 @@
+{
+  "n_boot": 5000,
+  "seed": 0,
+  "results": {
+    "phase1": {
+      "balanced_accuracy_gap": {
+        "mean_gap": -0.001293717104992513,
+        "ci_lo": -0.17024271483375586,
+        "ci_hi": 0.16344585824228666,
+        "pvalue": 0.9976,
+        "significant_at_0.05": false,
+        "n_boot_used": 5000,
+        "observed_mean_gap": -0.002207637642420268,
+        "observed_std_gap": 0.02775665300811025
+      },
+      "raw_accuracy_gap_dx_last_vs_pathology": {
+        "mean_gap": -0.062145624999999996,
+        "ci_lo": -0.1625,
+        "ci_hi": 0.0375,
+        "pvalue": 0.2292,
+        "significant_at_0.05": false,
+        "n_boot_used": 5000
+      },
+      "raw_accuracy_gap_dx_bl_vs_pathology": {
+        "mean_gap": 0.24480874999999996,
+        "ci_lo": 0.10625,
+        "ci_hi": 0.38125,
+        "pvalue": 0.0008,
+        "significant_at_0.05": true,
+        "n_boot_used": 5000
+      }
+    },
+    "phase2": {
+      "balanced_accuracy_gap": {
+        "mean_gap": 0.12709225047425166,
+        "ci_lo": -0.03830566292173433,
+        "ci_hi": 0.28761077884104186,
+        "pvalue": 0.1224,
+        "significant_at_0.05": false,
+        "n_boot_used": 5000,
+        "observed_mean_gap": 0.12522296544035677,
+        "observed_std_gap": 0.02097386103193848
+      },
+      "raw_accuracy_gap_dx_last_vs_pathology": {
+        "mean_gap": 0.014810000000000002,
+        "ci_lo": -0.075,
+        "ci_hi": 0.109375,
+        "pvalue": 0.7848,
+        "significant_at_0.05": false,
+        "n_boot_used": 5000
+      },
+      "raw_accuracy_gap_dx_bl_vs_pathology": {
+        "mean_gap": 0.48723875000000005,
+        "ci_lo": 0.3625,
+        "ci_hi": 0.6094531249999988,
+        "pvalue": 0.0,
+        "significant_at_0.05": true,
+        "n_boot_used": 5000
+      }
+    }
+  }
+}

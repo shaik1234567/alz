@@ -1,0 +1,97 @@
+{
+  "exp_name": "e5_trimodal_phase2_cv",
+  "modalities": [
+    "mri",
+    "pet",
+    "clinical"
+  ],
+  "n_folds": 5,
+  "fold_results": [
+    {
+      "fold": 0,
+      "n_test": 201,
+      "test_acc": 0.9054726368159204,
+      "test_macro_f1": 0.889368352513829
+    },
+    {
+      "fold": 1,
+      "n_test": 197,
+      "test_acc": 0.9086294416243654,
+      "test_macro_f1": 0.8670645397466332
+    },
+    {
+      "fold": 2,
+      "n_test": 202,
+      "test_acc": 0.9257425742574258,
+      "test_macro_f1": 0.9199519643163493
+    },
+    {
+      "fold": 3,
+      "n_test": 193,
+      "test_acc": 0.9326424870466321,
+      "test_macro_f1": 0.9322767187834655
+    },
+    {
+      "fold": 4,
+      "n_test": 198,
+      "test_acc": 0.9141414141414141,
+      "test_macro_f1": 0.9029078463889703
+    }
+  ],
+  "test_acc_mean": 0.9173257107771515,
+  "test_acc_std": 0.010312200838883824,
+  "test_macro_f1_mean": 0.9023138843498494,
+  "test_macro_f1_std": 0.022888115661096078,
+  "e6_holdout_results": [
+    {
+      "fold": 0,
+      "n": 64,
+      "acc_vs_clinical": 0.921875,
+      "f1_vs_clinical": 0.9217772967772967,
+      "n_valid_npadnc": 64,
+      "acc_vs_pathology": 0.40625,
+      "f1_vs_pathology": 0.39037532515793383
+    },
+    {
+      "fold": 1,
+      "n": 64,
+      "acc_vs_clinical": 0.921875,
+      "f1_vs_clinical": 0.9212675765095121,
+      "n_valid_npadnc": 64,
+      "acc_vs_pathology": 0.375,
+      "f1_vs_pathology": 0.3582938922695515
+    },
+    {
+      "fold": 2,
+      "n": 64,
+      "acc_vs_clinical": 0.890625,
+      "f1_vs_clinical": 0.8916245791245792,
+      "n_valid_npadnc": 64,
+      "acc_vs_pathology": 0.390625,
+      "f1_vs_pathology": 0.36758979001065506
+    },
+    {
+      "fold": 3,
+      "n": 64,
+      "acc_vs_clinical": 0.921875,
+      "f1_vs_clinical": 0.9212675765095121,
+      "n_valid_npadnc": 64,
+      "acc_vs_pathology": 0.375,
+      "f1_vs_pathology": 0.35805860805860806
+    },
+    {
+      "fold": 4,
+      "n": 64,
+      "acc_vs_clinical": 0.890625,
+      "f1_vs_clinical": 0.8901778329197684,
+      "n_valid_npadnc": 64,
+      "acc_vs_pathology": 0.390625,
+      "f1_vs_pathology": 0.37194749694749696
+    }
+  ],
+  "e6_acc_vs_clinical_mean": 0.909375,
+  "e6_acc_vs_clinical_std": 0.015309310892394862,
+  "e6_acc_vs_pathology_mean": 0.3875,
+  "e6_acc_vs_pathology_std": 0.011692679333668566,
+  "e6_gap_mean": 0.5218750000000001
+}

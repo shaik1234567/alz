@@ -1,0 +1,43 @@
+{
+  "exp_name": "e3_pet_phase2_cv",
+  "modalities": [
+    "pet"
+  ],
+  "n_folds": 5,
+  "fold_results": [
+    {
+      "fold": 0,
+      "n_test": 318,
+      "test_acc": 0.550314465408805,
+      "test_macro_f1": 0.515289889540722
+    },
+    {
+      "fold": 1,
+      "n_test": 324,
+      "test_acc": 0.5092592592592593,
+      "test_macro_f1": 0.4724438450247261
+    },
+    {
+      "fold": 2,
+      "n_test": 315,
+      "test_acc": 0.5238095238095238,
+      "test_macro_f1": 0.3657605552342395
+    },
+    {
+      "fold": 3,
+      "n_test": 312,
+      "test_acc": 0.4519230769230769,
+      "test_macro_f1": 0.431728602064221
+    },
+    {
+      "fold": 4,
+      "n_test": 313,
+      "test_acc": 0.5623003194888179,
+      "test_macro_f1": 0.536719162550865
+    }
+  ],
+  "test_acc_mean": 0.5195213289778966,
+  "test_acc_std": 0.03865612927098917,
+  "test_macro_f1_mean": 0.4643884108829547,
+  "test_macro_f1_std": 0.06112561690084528
+}

@@ -1,0 +1,36 @@
+{
+  "exp_name": "e2_mri_phase2",
+  "modalities": [
+    "mri"
+  ],
+  "n_train": 755,
+  "n_val": 162,
+  "n_test": 179,
+  "best_val_f1": 0.35949398182264797,
+  "test_loss": 1.439516683863528,
+  "test_acc": 0.48044692737430167,
+  "test_macro_f1": 0.3346382485138466,
+  "test_confusion_matrix": [
+    [
+      26,
+      38,
+      0
+    ],
+    [
+      27,
+      60,
+      0
+    ],
+    [
+      4,
+      24,
+      0
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "epochs_run": 40
+}

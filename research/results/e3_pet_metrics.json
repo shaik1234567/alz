@@ -1,0 +1,36 @@
+{
+  "exp_name": "e3_pet",
+  "modalities": [
+    "pet"
+  ],
+  "n_train": 181,
+  "n_val": 41,
+  "n_test": 41,
+  "best_val_f1": 0.6101154918359218,
+  "test_loss": 0.8609778924686152,
+  "test_acc": 0.6097560975609756,
+  "test_macro_f1": 0.6075036075036074,
+  "test_confusion_matrix": [
+    [
+      7,
+      3,
+      0
+    ],
+    [
+      4,
+      6,
+      7
+    ],
+    [
+      0,
+      2,
+      12
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "epochs_run": 40
+}

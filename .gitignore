@@ -1,7 +1,38 @@
-# ── Dataset (images) — NOT committed (per request; ~2.6 GB, 237k files) ──
+# ── ADNI raw data — NOT committed (ADNI Data Use Agreement prohibits
+#    redistributing raw imaging/clinical/biomarker downloads) ──
+adni/
+
+# ── Kaggle/OASIS raw datasets — NOT committed (large; OASIS has its own
+#    data-use terms; matches this repo's original "code only, no datasets"
+#    policy from the initial commit) ──
+data/
+
+# ── ADNI-derived cohort manifests, splits, subject-ID lists, and the
+#    processed NIfTI archives — NOT committed (still ADNI-derived data,
+#    still subject to the DUA even after preprocessing) ──
+research/data/
+
+# ── Stray backup checkpoint (redundant duplicate of mri_efficientnet.pt) ──
+backend/ml/saved_models/*.b0backup
+
+# ── Per-subject derived predictions (ADNI-subject-ID-linked outputs) ──
+research/results/*predictions*.csv
+research/results/e6_sensitivity_per_subject_labels.csv
+
+# ── Backend runtime / secrets / local state ──
+backend/.env
+backend/.venv/
+backend/alz.db
+backend/uploads/
+
+# ── Frontend build artifacts / dependencies ──
+frontend/node_modules/
+frontend/dist/
+
+# ── Dataset-style images (raw scans/photos) — NOT committed. Code-generated
+#    result figures are explicitly un-ignored below. ──
 *.jpg
 *.jpeg
-*.png
 *.gif
 *.bmp
 *.tif
@@ -11,6 +42,9 @@
 *.nii.gz
 *.dcm
 *.mgz
+*.png
+!research/results/figures/*.png
+!research/paper/figures/*.png
 
 # ── Build / cache junk ──
 __pycache__/
@@ -23,3 +57,4 @@ venv/
 # Clinical medical data (patient records) — excluded per request
 clinic data/alzheimers_disease_data.csv
 **/*alzheimers_disease_data.csv
+.gstack/

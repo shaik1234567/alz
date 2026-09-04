@@ -1,0 +1,36 @@
+{
+  "exp_name": "e3_pet_phase2",
+  "modalities": [
+    "pet"
+  ],
+  "n_train": 1113,
+  "n_val": 236,
+  "n_test": 233,
+  "best_val_f1": 0.5089433146307474,
+  "test_loss": 0.9090966271484359,
+  "test_acc": 0.5407725321888412,
+  "test_macro_f1": 0.4923839425464831,
+  "test_confusion_matrix": [
+    [
+      59,
+      38,
+      5
+    ],
+    [
+      27,
+      57,
+      19
+    ],
+    [
+      1,
+      17,
+      10
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "epochs_run": 40
+}

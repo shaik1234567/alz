@@ -1,0 +1,40 @@
+{
+  "exp_name": "e1b_enriched_cv",
+  "n_folds": 5,
+  "fold_results": [
+    {
+      "fold": 0,
+      "n_test": 339,
+      "test_acc": 0.9262536873156342,
+      "test_macro_f1": 0.8986495060864385
+    },
+    {
+      "fold": 1,
+      "n_test": 338,
+      "test_acc": 0.9171597633136095,
+      "test_macro_f1": 0.8967669951720006
+    },
+    {
+      "fold": 2,
+      "n_test": 337,
+      "test_acc": 0.9406528189910979,
+      "test_macro_f1": 0.9179011489028944
+    },
+    {
+      "fold": 3,
+      "n_test": 337,
+      "test_acc": 0.9317507418397626,
+      "test_macro_f1": 0.9122264212821221
+    },
+    {
+      "fold": 4,
+      "n_test": 336,
+      "test_acc": 0.9107142857142857,
+      "test_macro_f1": 0.9000093865865678
+    }
+  ],
+  "test_acc_mean": 0.925306259434878,
+  "test_acc_std": 0.01055686468024483,
+  "test_macro_f1_mean": 0.9051106916060047,
+  "test_macro_f1_std": 0.008385903744851037
+}

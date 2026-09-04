@@ -1,0 +1,53 @@
+{
+  "cv_accuracy": 0.9459,
+  "cv_std": 0.0117,
+  "test_accuracy": 0.9481,
+  "confusion_matrix": [
+    [
+      216,
+      0,
+      0,
+      0
+    ],
+    [
+      28,
+      165,
+      11,
+      0
+    ],
+    [
+      4,
+      8,
+      244,
+      0
+    ],
+    [
+      0,
+      0,
+      16,
+      600
+    ]
+  ],
+  "classes": [
+    "NonDemented",
+    "VeryMild",
+    "Mild",
+    "Moderate"
+  ],
+  "n_train": 7304,
+  "n_test": 1292,
+  "top_features": [
+    "mmse",
+    "mmse_cdr_interaction",
+    "cdr",
+    "living_facility",
+    "nwbv",
+    "diet_quality",
+    "age_nwbv_ratio",
+    "lifestyle_composite",
+    "sleep_hours",
+    "age",
+    "etiv",
+    "asf"
+  ]
+}

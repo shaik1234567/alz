@@ -1,0 +1,33 @@
+{
+  "exp_name": "e2d_mri_transfer2d",
+  "modalities": [
+    "mri_transfer2d"
+  ],
+  "n_train": 755,
+  "n_val": 162,
+  "n_test": 179,
+  "test_acc": 0.45251396648044695,
+  "test_macro_f1": 0.362750944146293,
+  "test_confusion_matrix": [
+    [
+      23,
+      39,
+      2
+    ],
+    [
+      22,
+      55,
+      10
+    ],
+    [
+      8,
+      17,
+      3
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ]
+}

@@ -1,0 +1,58 @@
+=== E5b: MRI+PET+Enriched-Clinical (CSF+DTI) fusion ===
+[e5b_trimodal_enriched] modalities=['mri', 'pet', 'clinical'] train=181 val=41 test=41
+[e5b_trimodal_enriched] epoch   1/40  train_loss=1.0923 acc=0.392  val_loss=1.1335 acc=0.317 f1=0.160  (44.5s)
+[e5b_trimodal_enriched] epoch   2/40  train_loss=0.8681 acc=0.624  val_loss=0.9983 acc=0.512 f1=0.479  (44.8s)
+[e5b_trimodal_enriched] epoch   3/40  train_loss=0.5872 acc=0.707  val_loss=0.5752 acc=0.780 f1=0.786  (45.4s)
+[e5b_trimodal_enriched] epoch   4/40  train_loss=0.5136 acc=0.773  val_loss=0.6088 acc=0.683 f1=0.675  (45.1s)
+[e5b_trimodal_enriched] epoch   5/40  train_loss=0.4297 acc=0.812  val_loss=0.5108 acc=0.829 f1=0.833  (45.0s)
+[e5b_trimodal_enriched] epoch   6/40  train_loss=0.4030 acc=0.829  val_loss=0.4871 acc=0.829 f1=0.833  (44.9s)
+[e5b_trimodal_enriched] epoch   7/40  train_loss=0.3655 acc=0.862  val_loss=0.5370 acc=0.805 f1=0.810  (45.2s)
+[e5b_trimodal_enriched] epoch   8/40  train_loss=0.3626 acc=0.829  val_loss=0.5314 acc=0.780 f1=0.779  (45.7s)
+[e5b_trimodal_enriched] epoch   9/40  train_loss=0.3220 acc=0.862  val_loss=0.5632 acc=0.756 f1=0.753  (45.6s)
+[e5b_trimodal_enriched] epoch  10/40  train_loss=0.2822 acc=0.884  val_loss=0.6223 acc=0.780 f1=0.775  (46.2s)
+[e5b_trimodal_enriched] epoch  11/40  train_loss=0.2889 acc=0.884  val_loss=0.6149 acc=0.780 f1=0.780  (46.3s)
+[e5b_trimodal_enriched] epoch  12/40  train_loss=0.2227 acc=0.917  val_loss=0.5097 acc=0.829 f1=0.834  (46.8s)
+[e5b_trimodal_enriched] epoch  13/40  train_loss=0.2054 acc=0.923  val_loss=0.6339 acc=0.780 f1=0.775  (46.8s)
+[e5b_trimodal_enriched] epoch  14/40  train_loss=0.2558 acc=0.895  val_loss=0.5613 acc=0.780 f1=0.785  (47.4s)
+[e5b_trimodal_enriched] epoch  15/40  train_loss=0.1819 acc=0.939  val_loss=0.5598 acc=0.780 f1=0.775  (47.7s)
+[e5b_trimodal_enriched] epoch  16/40  train_loss=0.1694 acc=0.939  val_loss=0.5720 acc=0.805 f1=0.807  (48.1s)
+[e5b_trimodal_enriched] epoch  17/40  train_loss=0.1670 acc=0.923  val_loss=0.5566 acc=0.854 f1=0.854  (47.6s)
+[e5b_trimodal_enriched] epoch  18/40  train_loss=0.2103 acc=0.917  val_loss=0.5760 acc=0.805 f1=0.806  (47.9s)
+[e5b_trimodal_enriched] epoch  19/40  train_loss=0.1726 acc=0.934  val_loss=0.7336 acc=0.805 f1=0.803  (47.8s)
+[e5b_trimodal_enriched] epoch  20/40  train_loss=0.1656 acc=0.928  val_loss=0.8327 acc=0.756 f1=0.739  (48.1s)
+[e5b_trimodal_enriched] epoch  21/40  train_loss=0.1430 acc=0.950  val_loss=0.7019 acc=0.805 f1=0.803  (47.7s)
+[e5b_trimodal_enriched] epoch  22/40  train_loss=0.1449 acc=0.928  val_loss=0.6222 acc=0.805 f1=0.809  (48.4s)
+[e5b_trimodal_enriched] epoch  23/40  train_loss=0.0945 acc=0.983  val_loss=0.9899 acc=0.780 f1=0.775  (47.6s)
+[e5b_trimodal_enriched] epoch  24/40  train_loss=0.1437 acc=0.945  val_loss=0.7361 acc=0.829 f1=0.829  (47.6s)
+[e5b_trimodal_enriched] epoch  25/40  train_loss=0.0992 acc=0.956  val_loss=0.6092 acc=0.829 f1=0.829  (47.6s)
+[e5b_trimodal_enriched] epoch  26/40  train_loss=0.1146 acc=0.961  val_loss=0.7772 acc=0.805 f1=0.803  (48.0s)
+[e5b_trimodal_enriched] epoch  27/40  train_loss=0.0738 acc=0.972  val_loss=0.7253 acc=0.829 f1=0.829  (47.9s)
+[e5b_trimodal_enriched] epoch  28/40  train_loss=0.0617 acc=0.967  val_loss=0.6380 acc=0.854 f1=0.857  (47.8s)
+[e5b_trimodal_enriched] epoch  29/40  train_loss=0.0508 acc=0.983  val_loss=0.9330 acc=0.780 f1=0.780  (48.0s)
+[e5b_trimodal_enriched] epoch  30/40  train_loss=0.0873 acc=0.967  val_loss=1.0643 acc=0.805 f1=0.803  (48.1s)
+[e5b_trimodal_enriched] epoch  31/40  train_loss=0.0825 acc=0.972  val_loss=0.8328 acc=0.805 f1=0.806  (47.7s)
+[e5b_trimodal_enriched] epoch  32/40  train_loss=0.0700 acc=0.978  val_loss=0.8841 acc=0.805 f1=0.803  (47.9s)
+[e5b_trimodal_enriched] epoch  33/40  train_loss=0.0734 acc=0.978  val_loss=0.9698 acc=0.805 f1=0.803  (48.0s)
+[e5b_trimodal_enriched] epoch  34/40  train_loss=0.0743 acc=0.989  val_loss=1.1923 acc=0.780 f1=0.776  (47.7s)
+[e5b_trimodal_enriched] epoch  35/40  train_loss=0.0843 acc=0.972  val_loss=0.9826 acc=0.780 f1=0.780  (48.5s)
+[e5b_trimodal_enriched] epoch  36/40  train_loss=0.0875 acc=0.972  val_loss=1.0171 acc=0.780 f1=0.780  (46.2s)
+[e5b_trimodal_enriched] epoch  37/40  train_loss=0.1663 acc=0.950  val_loss=0.8683 acc=0.780 f1=0.783  (39.3s)
+[e5b_trimodal_enriched] epoch  38/40  train_loss=0.0544 acc=0.994  val_loss=0.8362 acc=0.805 f1=0.807  (38.9s)
+[e5b_trimodal_enriched] epoch  39/40  train_loss=0.0604 acc=0.983  val_loss=0.9222 acc=0.805 f1=0.807  (38.6s)
+[e5b_trimodal_enriched] epoch  40/40  train_loss=0.0463 acc=0.994  val_loss=1.0369 acc=0.805 f1=0.806  (38.8s)
+[e5b_trimodal_enriched] TEST  acc=0.829  macro_f1=0.833  -> C:\Users\hp\Desktop\alz\research\results\e5b_trimodal_enriched_metrics.json
+=== E6b: Neuropathology calibration eval, enriched model ===
+Neuropathology holdout subjects with MRI+PET: 64
+{
+  "exp_name": "e6_neuropath_calibration_e5b_trimodal_enriched",
+  "n_holdout": 64,
+  "n_with_valid_npadnc": 64,
+  "accuracy_vs_clinical_dx": 0.765625,
+  "macro_f1_vs_clinical_dx": 0.7669347308816,
+  "accuracy_vs_neuropathology_gold_standard": 0.375,
+  "macro_f1_vs_neuropathology_gold_standard": 0.34357027835288706,
+  "spearman_rho_ad_prob_vs_braak_stage": 0.4565120671141209,
+  "spearman_pvalue": 0.00014973832225873715,
+  "note": "Comparing vs_clinical_dx to vs_neuropathology_gold_standard on the SAME held-out subjects directly quantifies clinical-label noise: a gap between the two numbers is the novel contribution's headline finding."
+}
+=== ALL ENRICHED EXPERIMENTS COMPLETE ===

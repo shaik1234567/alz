@@ -1,0 +1,43 @@
+{
+  "exp_name": "e3_pet_cv",
+  "modalities": [
+    "pet"
+  ],
+  "n_folds": 5,
+  "fold_results": [
+    {
+      "fold": 0,
+      "n_test": 56,
+      "test_acc": 0.5178571428571429,
+      "test_macro_f1": 0.4611474219317357
+    },
+    {
+      "fold": 1,
+      "n_test": 57,
+      "test_acc": 0.45614035087719296,
+      "test_macro_f1": 0.3894720373214997
+    },
+    {
+      "fold": 2,
+      "n_test": 48,
+      "test_acc": 0.4791666666666667,
+      "test_macro_f1": 0.465258361810086
+    },
+    {
+      "fold": 3,
+      "n_test": 52,
+      "test_acc": 0.5,
+      "test_macro_f1": 0.5109126984126985
+    },
+    {
+      "fold": 4,
+      "n_test": 50,
+      "test_acc": 0.46,
+      "test_macro_f1": 0.4143323996265173
+    }
+  ],
+  "test_acc_mean": 0.4826328320802006,
+  "test_acc_std": 0.023530752398516167,
+  "test_macro_f1_mean": 0.4482245838205074,
+  "test_macro_f1_std": 0.0423969124303371
+}

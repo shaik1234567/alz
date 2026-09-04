@@ -1,0 +1,38 @@
+{
+  "exp_name": "e5b_trimodal_enriched_v2",
+  "modalities": [
+    "mri",
+    "pet",
+    "clinical"
+  ],
+  "n_train": 181,
+  "n_val": 41,
+  "n_test": 41,
+  "best_val_f1": 0.8334491315136475,
+  "test_loss": 0.8808816237454643,
+  "test_acc": 0.8292682926829268,
+  "test_macro_f1": 0.8337373737373737,
+  "test_confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      4,
+      13,
+      0
+    ],
+    [
+      0,
+      3,
+      11
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "epochs_run": 40
+}

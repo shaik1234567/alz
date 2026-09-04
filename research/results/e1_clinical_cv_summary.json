@@ -1,0 +1,40 @@
+{
+  "exp_name": "e1_clinical_cv",
+  "n_folds": 5,
+  "fold_results": [
+    {
+      "fold": 0,
+      "n_test": 339,
+      "test_acc": 0.9233038348082596,
+      "test_macro_f1": 0.8962327545522001
+    },
+    {
+      "fold": 1,
+      "n_test": 338,
+      "test_acc": 0.9230769230769231,
+      "test_macro_f1": 0.9046586547087833
+    },
+    {
+      "fold": 2,
+      "n_test": 337,
+      "test_acc": 0.9287833827893175,
+      "test_macro_f1": 0.9044319730247811
+    },
+    {
+      "fold": 3,
+      "n_test": 337,
+      "test_acc": 0.9376854599406528,
+      "test_macro_f1": 0.9176995892887007
+    },
+    {
+      "fold": 4,
+      "n_test": 336,
+      "test_acc": 0.9166666666666666,
+      "test_macro_f1": 0.9025319057891417
+    }
+  ],
+  "test_acc_mean": 0.9259032534563639,
+  "test_acc_std": 0.007031005487957335,
+  "test_macro_f1_mean": 0.9051109754727215,
+  "test_macro_f1_std": 0.006994472722829145
+}

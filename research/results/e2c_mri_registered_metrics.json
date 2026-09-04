@@ -1,0 +1,36 @@
+{
+  "exp_name": "e2c_mri_registered",
+  "modalities": [
+    "mri"
+  ],
+  "n_train": 211,
+  "n_val": 44,
+  "n_test": 48,
+  "best_val_f1": 0.4181571815718157,
+  "test_loss": 1.0956580638885498,
+  "test_acc": 0.375,
+  "test_macro_f1": 0.31703216374269005,
+  "test_confusion_matrix": [
+    [
+      1,
+      6,
+      7
+    ],
+    [
+      3,
+      5,
+      9
+    ],
+    [
+      1,
+      4,
+      12
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "epochs_run": 40
+}

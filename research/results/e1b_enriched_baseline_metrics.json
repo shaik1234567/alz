@@ -1,0 +1,64 @@
+{
+  "exp_name": "e1b_enriched_biomarker_baseline",
+  "modalities": [
+    "clinical_cognitive",
+    "csf",
+    "dti"
+  ],
+  "n_train": 1179,
+  "n_val": 252,
+  "n_test": 256,
+  "csf_coverage_train": 177,
+  "dti_coverage_train": 614,
+  "test_acc": 0.88671875,
+  "test_macro_f1": 0.8608851565803347,
+  "test_confusion_matrix": [
+    [
+      95,
+      13,
+      0
+    ],
+    [
+      2,
+      108,
+      4
+    ],
+    [
+      0,
+      10,
+      24
+    ]
+  ],
+  "classes": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "feature_importances": {
+    "CDRSB": 0.3828488886356354,
+    "MMSE": 0.10787391662597656,
+    "FAQ": 0.08525272458791733,
+    "ADAS13": 0.04819033294916153,
+    "PHC_AB42": 0.0337483175098896,
+    "ADAS11": 0.03134369105100632,
+    "PHC_Tau": 0.026914171874523163,
+    "RAVLT_immediate": 0.023312116041779518,
+    "ADASQ4": 0.02255190722644329,
+    "FA_SCC": 0.021696213632822037,
+    "RAVLT_perc_forgetting": 0.017117531970143318,
+    "APOE4": 0.017000578343868256,
+    "RAVLT_learning": 0.01643686182796955,
+    "PTGENDER": 0.016419118270277977,
+    "FA_BCC": 0.0160603616386652,
+    "MOCA": 0.015986934304237366,
+    "RAVLT_forgetting": 0.015778200700879097,
+    "PHC_pTau181": 0.015537867322564125,
+    "PTEDUCAT": 0.015461388044059277,
+    "FA_GCC": 0.015389014035463333,
+    "FA_CST_L": 0.015217503532767296,
+    "AGE": 0.014779819175601006,
+    "FA_CST_R": 0.01380541455000639,
+    "FA_FX": 0.01127701997756958
+  },
+  "comparison_to_e1_cognitive_only_acc": 0.890625
+}

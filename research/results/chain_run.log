@@ -1,0 +1,163 @@
+=== Rebuilding manifest (PET conversion complete) ===
+
+============================================================
+FINAL MANIFEST SUMMARY
+============================================================
+Total subjects: 381
+  MRI only:        54
+  PET only:        0
+  MRI + PET:       327
+  Neuropath-confirmed (E6): 78
+  With missing dx_class: 0
+
+dx_class distribution (MRI+PET subjects):
+dx_class
+MCI    127
+AD     105
+CN      95
+
+Wrote manifest -> C:\Users\hp\Desktop\alz\research\data\final_manifest.csv
+=== E3: PET-only ===
+[e3_pet] modalities=['pet'] train=181 val=41 test=41
+[e3_pet] epoch   1/40  train_loss=1.1229 acc=0.359  val_loss=1.1338 acc=0.317 f1=0.160  (23.3s)
+[e3_pet] epoch   2/40  train_loss=1.0739 acc=0.398  val_loss=1.0894 acc=0.390 f1=0.187  (21.0s)
+[e3_pet] epoch   3/40  train_loss=1.0251 acc=0.470  val_loss=1.1339 acc=0.463 f1=0.435  (21.1s)
+[e3_pet] epoch   4/40  train_loss=1.0081 acc=0.497  val_loss=1.4981 acc=0.293 f1=0.151  (21.2s)
+[e3_pet] epoch   5/40  train_loss=0.9869 acc=0.453  val_loss=1.0539 acc=0.512 f1=0.517  (21.2s)
+[e3_pet] epoch   6/40  train_loss=0.9915 acc=0.464  val_loss=1.8619 acc=0.317 f1=0.160  (21.1s)
+[e3_pet] epoch   7/40  train_loss=1.0374 acc=0.508  val_loss=1.8738 acc=0.317 f1=0.160  (21.1s)
+[e3_pet] epoch   8/40  train_loss=0.9901 acc=0.448  val_loss=1.2195 acc=0.415 f1=0.242  (21.0s)
+[e3_pet] epoch   9/40  train_loss=0.9849 acc=0.525  val_loss=0.9888 acc=0.610 f1=0.610  (21.4s)
+[e3_pet] epoch  10/40  train_loss=0.9853 acc=0.448  val_loss=1.2304 acc=0.366 f1=0.282  (21.2s)
+[e3_pet] epoch  11/40  train_loss=0.9507 acc=0.514  val_loss=1.2829 acc=0.390 f1=0.298  (22.2s)
+[e3_pet] epoch  12/40  train_loss=0.9562 acc=0.492  val_loss=1.6734 acc=0.390 f1=0.187  (21.6s)
+[e3_pet] epoch  13/40  train_loss=0.9656 acc=0.481  val_loss=1.1883 acc=0.317 f1=0.193  (21.1s)
+[e3_pet] epoch  14/40  train_loss=0.9565 acc=0.503  val_loss=1.1346 acc=0.512 f1=0.452  (21.0s)
+[e3_pet] epoch  15/40  train_loss=0.9573 acc=0.514  val_loss=1.1992 acc=0.341 f1=0.255  (21.8s)
+[e3_pet] epoch  16/40  train_loss=0.9620 acc=0.536  val_loss=0.9821 acc=0.537 f1=0.521  (21.8s)
+[e3_pet] epoch  17/40  train_loss=0.9959 acc=0.459  val_loss=1.0025 acc=0.561 f1=0.549  (21.3s)
+[e3_pet] epoch  18/40  train_loss=0.9754 acc=0.481  val_loss=1.0556 acc=0.366 f1=0.373  (21.4s)
+[e3_pet] epoch  19/40  train_loss=0.9742 acc=0.519  val_loss=1.0552 acc=0.415 f1=0.372  (21.6s)
+[e3_pet] epoch  20/40  train_loss=0.9239 acc=0.508  val_loss=1.2733 acc=0.317 f1=0.195  (21.6s)
+[e3_pet] epoch  21/40  train_loss=0.9404 acc=0.503  val_loss=1.4191 acc=0.293 f1=0.151  (22.0s)
+[e3_pet] epoch  22/40  train_loss=0.9108 acc=0.530  val_loss=1.0006 acc=0.463 f1=0.462  (22.0s)
+[e3_pet] epoch  23/40  train_loss=0.9469 acc=0.492  val_loss=1.2699 acc=0.463 f1=0.428  (21.7s)
+[e3_pet] epoch  24/40  train_loss=0.8968 acc=0.525  val_loss=0.9649 acc=0.537 f1=0.512  (22.1s)
+[e3_pet] epoch  25/40  train_loss=0.9360 acc=0.486  val_loss=1.8265 acc=0.317 f1=0.160  (21.7s)
+[e3_pet] epoch  26/40  train_loss=0.9059 acc=0.519  val_loss=1.3396 acc=0.293 f1=0.151  (21.6s)
+[e3_pet] epoch  27/40  train_loss=0.9923 acc=0.486  val_loss=1.2110 acc=0.366 f1=0.316  (21.6s)
+[e3_pet] epoch  28/40  train_loss=0.9435 acc=0.541  val_loss=1.2445 acc=0.341 f1=0.235  (21.8s)
+[e3_pet] epoch  29/40  train_loss=0.8807 acc=0.569  val_loss=1.0098 acc=0.585 f1=0.575  (22.1s)
+[e3_pet] epoch  30/40  train_loss=0.9091 acc=0.514  val_loss=2.0162 acc=0.317 f1=0.160  (22.1s)
+[e3_pet] epoch  31/40  train_loss=0.8664 acc=0.569  val_loss=1.6927 acc=0.293 f1=0.151  (22.7s)
+[e3_pet] epoch  32/40  train_loss=0.8532 acc=0.602  val_loss=1.6306 acc=0.317 f1=0.164  (22.7s)
+[e3_pet] epoch  33/40  train_loss=0.8806 acc=0.464  val_loss=1.1611 acc=0.415 f1=0.391  (22.5s)
+[e3_pet] epoch  34/40  train_loss=0.8458 acc=0.514  val_loss=1.1756 acc=0.463 f1=0.443  (22.4s)
+[e3_pet] epoch  35/40  train_loss=0.8637 acc=0.564  val_loss=2.0462 acc=0.341 f1=0.204  (22.5s)
+[e3_pet] epoch  36/40  train_loss=0.8338 acc=0.547  val_loss=2.0057 acc=0.293 f1=0.151  (22.7s)
+[e3_pet] epoch  37/40  train_loss=0.7891 acc=0.646  val_loss=1.3459 acc=0.317 f1=0.219  (22.7s)
+[e3_pet] epoch  38/40  train_loss=0.7796 acc=0.635  val_loss=1.9459 acc=0.293 f1=0.151  (22.5s)
+[e3_pet] epoch  39/40  train_loss=0.7585 acc=0.630  val_loss=2.9578 acc=0.293 f1=0.151  (19.4s)
+[e3_pet] epoch  40/40  train_loss=0.7993 acc=0.586  val_loss=1.0515 acc=0.390 f1=0.392  (18.7s)
+[e3_pet] TEST  acc=0.610  macro_f1=0.608  -> C:\Users\hp\Desktop\alz\research\results\e3_pet_metrics.json
+=== E4: MRI+PET fusion ===
+[e4_mri_pet] modalities=['mri', 'pet'] train=181 val=41 test=41
+[e4_mri_pet] epoch   1/40  train_loss=1.1245 acc=0.320  val_loss=1.0944 acc=0.341 f1=0.204  (41.0s)
+[e4_mri_pet] epoch   2/40  train_loss=1.0972 acc=0.359  val_loss=1.0932 acc=0.390 f1=0.321  (42.7s)
+[e4_mri_pet] epoch   3/40  train_loss=1.0894 acc=0.315  val_loss=1.0995 acc=0.293 f1=0.226  (41.0s)
+[e4_mri_pet] epoch   4/40  train_loss=1.0530 acc=0.425  val_loss=1.1494 acc=0.317 f1=0.160  (41.9s)
+[e4_mri_pet] epoch   5/40  train_loss=1.0175 acc=0.481  val_loss=1.0856 acc=0.317 f1=0.281  (40.3s)
+[e4_mri_pet] epoch   6/40  train_loss=0.9986 acc=0.448  val_loss=1.7730 acc=0.317 f1=0.160  (40.6s)
+[e4_mri_pet] epoch   7/40  train_loss=1.0344 acc=0.442  val_loss=2.0906 acc=0.317 f1=0.160  (40.0s)
+[e4_mri_pet] epoch   8/40  train_loss=0.9920 acc=0.503  val_loss=1.0323 acc=0.512 f1=0.475  (44.0s)
+[e4_mri_pet] epoch   9/40  train_loss=0.9902 acc=0.475  val_loss=1.0061 acc=0.537 f1=0.516  (50.1s)
+[e4_mri_pet] epoch  10/40  train_loss=0.9447 acc=0.541  val_loss=1.3748 acc=0.390 f1=0.298  (50.7s)
+[e4_mri_pet] epoch  11/40  train_loss=0.9753 acc=0.497  val_loss=0.9716 acc=0.488 f1=0.442  (49.9s)
+[e4_mri_pet] epoch  12/40  train_loss=0.9392 acc=0.564  val_loss=1.2926 acc=0.341 f1=0.205  (50.4s)
+[e4_mri_pet] epoch  13/40  train_loss=0.9769 acc=0.503  val_loss=1.0081 acc=0.463 f1=0.454  (51.0s)
+[e4_mri_pet] epoch  14/40  train_loss=0.9833 acc=0.492  val_loss=1.0349 acc=0.366 f1=0.296  (51.1s)
+[e4_mri_pet] epoch  15/40  train_loss=0.9609 acc=0.481  val_loss=1.1116 acc=0.341 f1=0.294  (51.7s)
+[e4_mri_pet] epoch  16/40  train_loss=0.9700 acc=0.541  val_loss=1.0101 acc=0.463 f1=0.382  (49.1s)
+[e4_mri_pet] epoch  17/40  train_loss=0.9001 acc=0.481  val_loss=1.0388 acc=0.415 f1=0.389  (50.6s)
+[e4_mri_pet] epoch  18/40  train_loss=0.9992 acc=0.436  val_loss=1.1044 acc=0.366 f1=0.309  (50.3s)
+[e4_mri_pet] epoch  19/40  train_loss=1.0178 acc=0.497  val_loss=1.1194 acc=0.415 f1=0.343  (50.8s)
+[e4_mri_pet] epoch  20/40  train_loss=0.9509 acc=0.508  val_loss=1.1070 acc=0.537 f1=0.514  (50.7s)
+[e4_mri_pet] epoch  21/40  train_loss=0.9327 acc=0.547  val_loss=0.9975 acc=0.488 f1=0.476  (47.3s)
+[e4_mri_pet] epoch  22/40  train_loss=0.9648 acc=0.530  val_loss=0.9634 acc=0.512 f1=0.505  (48.3s)
+[e4_mri_pet] epoch  23/40  train_loss=0.8885 acc=0.525  val_loss=1.0097 acc=0.537 f1=0.496  (48.1s)
+[e4_mri_pet] epoch  24/40  train_loss=0.9212 acc=0.508  val_loss=1.1450 acc=0.415 f1=0.359  (48.3s)
+[e4_mri_pet] epoch  25/40  train_loss=0.9311 acc=0.530  val_loss=1.2892 acc=0.317 f1=0.160  (48.4s)
+[e4_mri_pet] epoch  26/40  train_loss=0.9091 acc=0.552  val_loss=0.9865 acc=0.512 f1=0.460  (48.4s)
+[e4_mri_pet] epoch  27/40  train_loss=0.8709 acc=0.558  val_loss=1.1317 acc=0.366 f1=0.287  (48.1s)
+[e4_mri_pet] epoch  28/40  train_loss=0.8741 acc=0.508  val_loss=1.2062 acc=0.439 f1=0.383  (48.3s)
+[e4_mri_pet] epoch  29/40  train_loss=0.8581 acc=0.613  val_loss=1.0175 acc=0.537 f1=0.527  (48.3s)
+[e4_mri_pet] epoch  30/40  train_loss=0.8342 acc=0.547  val_loss=0.9830 acc=0.537 f1=0.538  (48.3s)
+[e4_mri_pet] epoch  31/40  train_loss=0.8592 acc=0.580  val_loss=0.9762 acc=0.512 f1=0.500  (48.8s)
+[e4_mri_pet] epoch  32/40  train_loss=0.7899 acc=0.608  val_loss=1.0385 acc=0.488 f1=0.382  (48.2s)
+[e4_mri_pet] epoch  33/40  train_loss=0.8573 acc=0.586  val_loss=1.1715 acc=0.463 f1=0.425  (47.8s)
+[e4_mri_pet] epoch  34/40  train_loss=0.8604 acc=0.519  val_loss=1.4625 acc=0.366 f1=0.282  (48.5s)
+[e4_mri_pet] epoch  35/40  train_loss=0.7714 acc=0.685  val_loss=1.2409 acc=0.439 f1=0.417  (47.7s)
+[e4_mri_pet] epoch  36/40  train_loss=0.7083 acc=0.674  val_loss=0.9821 acc=0.585 f1=0.564  (47.9s)
+[e4_mri_pet] epoch  37/40  train_loss=0.6939 acc=0.685  val_loss=1.1555 acc=0.488 f1=0.381  (47.9s)
+[e4_mri_pet] epoch  38/40  train_loss=0.7349 acc=0.657  val_loss=1.2877 acc=0.415 f1=0.395  (47.8s)
+[e4_mri_pet] epoch  39/40  train_loss=0.7016 acc=0.669  val_loss=1.7898 acc=0.366 f1=0.299  (48.2s)
+[e4_mri_pet] epoch  40/40  train_loss=0.7152 acc=0.608  val_loss=1.1215 acc=0.537 f1=0.533  (47.5s)
+[e4_mri_pet] TEST  acc=0.610  macro_f1=0.602  -> C:\Users\hp\Desktop\alz\research\results\e4_mri_pet_metrics.json
+=== E5: MRI+PET+Clinical tri-modal fusion ===
+[e5_trimodal] modalities=['mri', 'pet', 'clinical'] train=181 val=41 test=41
+[e5_trimodal] epoch   1/40  train_loss=1.0955 acc=0.387  val_loss=1.0409 acc=0.585 f1=0.485  (47.7s)
+[e5_trimodal] epoch   2/40  train_loss=0.9218 acc=0.591  val_loss=0.7346 acc=0.634 f1=0.579  (48.1s)
+[e5_trimodal] epoch   3/40  train_loss=0.5861 acc=0.724  val_loss=0.5408 acc=0.805 f1=0.809  (41.8s)
+[e5_trimodal] epoch   4/40  train_loss=0.4713 acc=0.779  val_loss=0.5286 acc=0.829 f1=0.834  (39.2s)
+[e5_trimodal] epoch   5/40  train_loss=0.4877 acc=0.757  val_loss=0.6402 acc=0.610 f1=0.530  (38.8s)
+[e5_trimodal] epoch   6/40  train_loss=0.4663 acc=0.768  val_loss=0.5238 acc=0.780 f1=0.784  (39.0s)
+[e5_trimodal] epoch   7/40  train_loss=0.3850 acc=0.845  val_loss=0.4948 acc=0.854 f1=0.857  (38.9s)
+[e5_trimodal] epoch   8/40  train_loss=0.3823 acc=0.845  val_loss=0.6005 acc=0.732 f1=0.725  (38.6s)
+[e5_trimodal] epoch   9/40  train_loss=0.3885 acc=0.834  val_loss=0.5556 acc=0.780 f1=0.784  (38.5s)
+[e5_trimodal] epoch  10/40  train_loss=0.2949 acc=0.873  val_loss=0.4804 acc=0.805 f1=0.809  (39.3s)
+[e5_trimodal] epoch  11/40  train_loss=0.3210 acc=0.873  val_loss=0.4808 acc=0.805 f1=0.810  (39.3s)
+[e5_trimodal] epoch  12/40  train_loss=0.3049 acc=0.890  val_loss=0.4739 acc=0.780 f1=0.785  (38.7s)
+[e5_trimodal] epoch  13/40  train_loss=0.2854 acc=0.878  val_loss=0.5057 acc=0.829 f1=0.831  (38.4s)
+[e5_trimodal] epoch  14/40  train_loss=0.2413 acc=0.923  val_loss=0.5249 acc=0.805 f1=0.809  (38.7s)
+[e5_trimodal] epoch  15/40  train_loss=0.2340 acc=0.895  val_loss=0.6286 acc=0.780 f1=0.775  (38.8s)
+[e5_trimodal] epoch  16/40  train_loss=0.2377 acc=0.890  val_loss=0.4968 acc=0.780 f1=0.785  (39.5s)
+[e5_trimodal] epoch  17/40  train_loss=0.2598 acc=0.884  val_loss=0.5232 acc=0.805 f1=0.806  (38.8s)
+[e5_trimodal] epoch  18/40  train_loss=0.1768 acc=0.934  val_loss=0.5975 acc=0.805 f1=0.802  (39.0s)
+[e5_trimodal] epoch  19/40  train_loss=0.1651 acc=0.934  val_loss=0.5273 acc=0.805 f1=0.809  (39.2s)
+[e5_trimodal] epoch  20/40  train_loss=0.1426 acc=0.945  val_loss=0.5824 acc=0.780 f1=0.782  (38.9s)
+[e5_trimodal] epoch  21/40  train_loss=0.1602 acc=0.950  val_loss=0.5907 acc=0.780 f1=0.784  (39.4s)
+[e5_trimodal] epoch  22/40  train_loss=0.1428 acc=0.950  val_loss=0.6366 acc=0.732 f1=0.733  (39.4s)
+[e5_trimodal] epoch  23/40  train_loss=0.1589 acc=0.939  val_loss=0.7591 acc=0.780 f1=0.780  (39.0s)
+[e5_trimodal] epoch  24/40  train_loss=0.1305 acc=0.950  val_loss=0.7707 acc=0.780 f1=0.775  (38.7s)
+[e5_trimodal] epoch  25/40  train_loss=0.1462 acc=0.945  val_loss=0.7039 acc=0.780 f1=0.780  (38.9s)
+[e5_trimodal] epoch  26/40  train_loss=0.1355 acc=0.939  val_loss=0.5789 acc=0.829 f1=0.833  (39.2s)
+[e5_trimodal] epoch  27/40  train_loss=0.1269 acc=0.945  val_loss=0.6631 acc=0.805 f1=0.810  (39.2s)
+[e5_trimodal] epoch  28/40  train_loss=0.1127 acc=0.961  val_loss=0.6803 acc=0.805 f1=0.806  (39.0s)
+[e5_trimodal] epoch  29/40  train_loss=0.0979 acc=0.972  val_loss=0.8279 acc=0.805 f1=0.806  (39.0s)
+[e5_trimodal] epoch  30/40  train_loss=0.0612 acc=0.983  val_loss=0.7023 acc=0.805 f1=0.810  (39.0s)
+[e5_trimodal] epoch  31/40  train_loss=0.1356 acc=0.939  val_loss=0.9332 acc=0.829 f1=0.832  (38.9s)
+[e5_trimodal] epoch  32/40  train_loss=0.1957 acc=0.917  val_loss=0.6263 acc=0.829 f1=0.832  (39.2s)
+[e5_trimodal] epoch  33/40  train_loss=0.0947 acc=0.961  val_loss=0.7482 acc=0.829 f1=0.829  (39.0s)
+[e5_trimodal] epoch  34/40  train_loss=0.0666 acc=0.983  val_loss=0.7098 acc=0.829 f1=0.832  (39.1s)
+[e5_trimodal] epoch  35/40  train_loss=0.0991 acc=0.956  val_loss=0.7787 acc=0.805 f1=0.806  (39.2s)
+[e5_trimodal] epoch  36/40  train_loss=0.0668 acc=0.989  val_loss=0.6660 acc=0.805 f1=0.806  (39.1s)
+[e5_trimodal] epoch  37/40  train_loss=0.0477 acc=0.989  val_loss=0.7977 acc=0.854 f1=0.858  (39.0s)
+[e5_trimodal] epoch  38/40  train_loss=0.0484 acc=0.983  val_loss=0.7315 acc=0.805 f1=0.806  (39.1s)
+[e5_trimodal] epoch  39/40  train_loss=0.0421 acc=0.983  val_loss=0.8312 acc=0.829 f1=0.832  (39.2s)
+[e5_trimodal] epoch  40/40  train_loss=0.0920 acc=0.967  val_loss=0.9041 acc=0.805 f1=0.806  (38.8s)
+[e5_trimodal] TEST  acc=0.854  macro_f1=0.860  -> C:\Users\hp\Desktop\alz\research\results\e5_trimodal_metrics.json
+=== E6: Neuropathology calibration evaluation ===
+Neuropathology holdout subjects with MRI+PET: 64
+{
+  "exp_name": "e6_neuropath_calibration_e5_trimodal",
+  "n_holdout": 64,
+  "n_with_valid_npadnc": 0,
+  "accuracy_vs_clinical_dx": 0.78125,
+  "macro_f1_vs_clinical_dx": 0.7870845204178538,
+  "accuracy_vs_neuropathology_gold_standard": NaN,
+  "macro_f1_vs_neuropathology_gold_standard": NaN,
+  "spearman_rho_ad_prob_vs_braak_stage": 0.4449201088722214,
+  "spearman_pvalue": 0.00022998740784568132,
+  "note": "Comparing vs_clinical_dx to vs_neuropathology_gold_standard on the SAME held-out subjects directly quantifies clinical-label noise: a gap between the two numbers is the novel contribution's headline finding."
+}
+=== ALL EXPERIMENTS COMPLETE ===
